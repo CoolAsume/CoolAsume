@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="banner" src="https://github.com" />
+<img width="100%" alt="banner" src="https:&#47;&#47;github.com&#47;user-attachments&#47;assets&#47;fdf471d0-0aef-487a-81b4-cc95f7103352" />
 
 $$\color{#FF4B4B}\text{Hɪ ! ?}\quad\color{#FFFFFF}\text{Mʏ ᴩʀɴs}\quad\color{#FF4B4B}\text{Aɴʏ / sʜᴇ .}$$
 
@@ -11,6 +11,5 @@ $$\color{#FFD166}\text{୨୧}\ \color{#FF4B4B}\text{ɪsᴛᴩ | ᴇsᴛᴩ}\ \c
 𝓛𝓸𝓸𝓴𝓲𝓷𝓰 𝓯𝓸𝓻 𝓯𝓻𝓲𝓮𝓷𝓭𝓼
 
 </div>
-
 
 
