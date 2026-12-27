@@ -1,11 +1,12 @@
 <div align="center">
 
-$${\color{#FF2A2A}\text{Hi ! ? \quad My prns \quad Any/she.}}$$
+$${\color{#FF2A2A}\texttt{Hi ! ? \quad My prns \quad Any/she.}}$$
 
-┊ ${\color{#FFD700}\text{Call me}}$ ${\color{#2ECC71}\text{Gysmix}}$ ┊
+┊ ${\color{#FFD700}\textit{Call me}}$ ${\color{#2ECC71}\textbf{Gysmix}}$ ┊
 
-୨୧ $${\color{#FF2A2A}\text{ISTP \mid ESTP}}$$ ┊ ✦ $${\color{#FF2A2A}\text{9w8.}}$$ ✦ ┊
+୨୧ ${\color{#FF2A2A}\texttt{ISTP | ESTP}}$ ┊ ✦ ${\color{#FF2A2A}\textbf{9w8.}}$ ✦ ┊
 
-**Looking for friends**
+<sub><b>Looking for friends</b></sub>
 
 </div>
+
