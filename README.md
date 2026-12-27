@@ -1,12 +1,12 @@
 <div align="center">
 
-$$\textcolor{#FF2A2A}{\mathtt{Hi\ !\ ?\quad My\ prns\quad Any/she.}}$$
+$$\color{#FF4B4B}Hi\ !\ ?\quad\color{#FFFFFF}My\ prns\quad\color{#FF4B4B}Any\ /\ she\ .$$
 
-┊ $\textcolor{#FFD700}{\mathit{Call\ me}}$ $\textcolor{#2ECC71}{\mathfrak{Gysmix}}$ ┊
+$$\color{#FFFFFF}\text{┆}\ \color{#FFD166}Call\ me\ \color{#06D6A0}Gysmix\ \color{#FFFFFF}\text{┆}$$
 
-୨୧ $\textcolor{#FF2A2A}{\mathcal{ISTP}\text{ | }\mathcal{ESTP}}$ ┊ ✦ $\textcolor{#FF2A2A}{\mathbb{9w8}.}$ ✦ ┊
+$$\color{#FFD166}\text{୨୧}\ \color{#FF4B4B}ISTP\ |\ ESTP\ \color{#FFFFFF}\text{┆}\ \color{#FFFFFF}\text{✦}\ \color{#FF4B4B}9w8\ .\ \color{#FFFFFF}\text{✦}\ \color{#FFFFFF}\text{┆}$$
 
-<sub><b>𝓛𝓸𝓸𝓴𝓲𝓷𝓰 𝓯𝓸𝓻 𝓯𝓻𝓲𝓮𝓷𝓭𝓼</b></sub>
+𝓛𝓸𝓸𝓴𝓲𝓷𝓰 𝓯𝓸𝓻 𝓯𝓻𝓲𝓮𝓷𝓭𝓼
 
 </div>
 
